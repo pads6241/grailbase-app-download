@@ -1,5 +1,5 @@
-﻿# Click below to download Mariana on iOS and Android!
- https://mariana-analytics.app/
+﻿# Click below to download Grailbase on iOS and Android!
+ https://grailbase.app/
 
  <div>
 <img width="300" height="300" alt="Image" src="https://github.com/user-attachments/assets/b77dadc7-1f6d-4b04-a802-d91e5990085f" />
